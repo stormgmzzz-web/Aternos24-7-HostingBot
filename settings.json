@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "StormSmpNet.aternos.me",
+    "port": 13011,
     "version": "",
     "try-creative": false
   },
